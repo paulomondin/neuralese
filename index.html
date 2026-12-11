@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Neuralese — $NEURALESE</title>
-<meta name="claude:search" content="Community website for the Neuralese memecoin on Solana, themed on the idea of AI agents talking to each other in vectors instead of words. Visitors read what neuralese means, copy the contract address, follow buying steps and play with a text-to-vector encoder. Dark, black-and-white techno look with an animated signal between two machine nodes, like a crypto token landing page.">
+<meta name="claude:search" content="Website for the Neuralese memecoin launching on On Curb (Robinhood Chain), themed on the idea of AI agents talking to each other in vectors instead of words. Visitors read what neuralese means, copy the contract address, follow buying steps and play with a text-to-vector encoder. Dark, black-and-white techno look with an animated signal between two machine nodes, like a crypto token landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@1,700;1,900&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -48,19 +48,21 @@ nav .links{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px}nav .links a{
 .ca code{font:500 14px "IBM Plex Mono",monospace;background:var(--bg2);border:1px solid var(--line);padding:11px 14px;border-radius:4px;overflow-wrap:anywhere;flex:1 1 300px;max-width:560px}
 .cta{display:flex;flex-wrap:wrap;gap:10px}
 .copied{color:var(--acc);font-size:14px;min-width:60px}
+.badge{display:inline-flex;align-items:center;gap:10px;margin:0 0 16px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(14,16,19,.8);font-size:14px;font-weight:600}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 10px var(--acc)}
 </style>
 <header class="hero" id="top">
   <div class="fig"><canvas id="sig" aria-label="Animation of two AI agents exchanging unreadable vector packets"></canvas></div>
   <div class="copy">
+    <p class="badge"><span class="dot"></span>Launching on On Curb · Robinhood Chain</p>
     <h1 class="title">NEURALESE</h1>
     <p class="lede">The language machines speak when no one is listening. Not words — vectors. <b>$NEURALESE</b> is the community token for the moment AI stopped talking in English.</p>
     <div class="ca">
-      <code id="caText">BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK</code>
-      <button class="btn" id="copyBtn" type="button">Copy CA</button><span class="copied" id="copyMsg" aria-live="polite"></span>
+      <code id="caText">Contract address drops at launch</code>
+      <button class="btn" id="copyBtn" type="button" hidden>Copy CA</button><span class="copied" id="copyMsg" aria-live="polite"></span>
     </div>
     <div class="cta">
-      <a class="btn solid" href="https://jup.ag/swap/SOL-BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK">Buy on Jupiter</a>
-      <a class="btn" href="https://dexscreener.com/solana/BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK">Chart</a>
+      <a class="btn solid" href="https://oncurb.fun">Open On Curb</a>
       <a class="btn" href="https://x.com/search?q=%24NEURALESE&f=live">Community on X</a>
     </div>
   </div>
@@ -162,10 +164,10 @@ nav .links{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px}nav .links a{
 <section class="band" id="buy"><div class="wrap">
   <h2>How to buy</h2>
   <ol class="steps">
-    <li><h3>Get a wallet</h3><p>Install Phantom or Solflare on your phone or browser.</p></li>
-    <li><h3>Add SOL</h3><p>Buy SOL on an exchange and send it to your wallet.</p></li>
-    <li><h3>Paste the CA</h3><p>Open Jupiter, paste the contract address above and check the token name.</p></li>
-    <li><h3>Swap</h3><p>Choose how much SOL to swap for $NEURALESE and confirm.</p></li>
+    <li><h3>Get a wallet</h3><p>Use an EVM wallet like MetaMask or Rabby on your phone or browser.</p></li>
+    <li><h3>Fund it</h3><p>Add Robinhood Chain to your wallet and bridge funds to it.</p></li>
+    <li><h3>Open On Curb</h3><p>Go to oncurb.fun, connect your wallet and find $NEURALESE by its contract address.</p></li>
+    <li><h3>Buy</h3><p>Choose how much to buy and confirm. Check the pool's market hours first.</p></li>
   </ol>
 </div></section>
 
@@ -180,11 +182,11 @@ nav .links{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px}nav .links a{
   <h2>Token</h2>
   <table class="facts">
     <tr><th>Ticker</th><td>$NEURALESE</td></tr>
-    <tr><th>Chain</th><td>Solana</td></tr>
-    <tr><th>Pool</th><td>Raydium CPMM · NEURALESE / FRONTIER</td></tr>
-    <tr><th>Contract</th><td><code>BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK</code></td></tr>
-    <tr><th>Live price & liquidity</th><td><a href="https://dexscreener.com/solana/BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK">DexScreener ↗</a></td></tr>
-  </table>
+    <tr><th>Chain</th><td>Robinhood Chain</td></tr>
+    <tr><th>Launchpad</th><td><a href="https://oncurb.fun">On Curb ↗</a></td></tr>
+    <tr><th>Contract</th><td id="caTable">Drops at launch</td></tr>
+    <tr><th>Heads up</th><td style="font-weight:400">This is a new token on Robinhood Chain. Tokens with the same name on other chains are not related. Always check the contract address here.</td></tr>
+      </table>
 </div></section>
 
 <style>
@@ -193,12 +195,13 @@ footer .wrap{display:grid;gap:10px}footer .logo{font-size:28px;margin:0 0 6px}
 </style>
 <footer><div class="wrap">
   <span class="logo">NEURALESE</span>
-  <p style="margin:0;max-width:72ch">Community-made site. $NEURALESE is a memecoin with no intrinsic value or expected financial return. It is not affiliated with, endorsed by or connected to Microsoft or any AI company or researcher mentioned here. Crypto is highly volatile — never invest more than you can afford to lose. Nothing here is financial advice.</p>
+  <p style="margin:0;max-width:72ch">$NEURALESE is a memecoin with no intrinsic value or expected financial return. It is not affiliated with, endorsed by or connected to On Curb, Microsoft or any AI company or researcher mentioned here. Crypto is highly volatile — never invest more than you can afford to lose. Nothing here is financial advice.</p>
 </div></footer>
 
 <script>
 {
-const CA='BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK';
+const CA='';
+if(CA){document.getElementById('caText').textContent=CA;document.getElementById('caTable').textContent=CA;document.getElementById('copyBtn').hidden=false}
 const msg=document.getElementById('copyMsg');
 document.getElementById('copyBtn').addEventListener('click',async()=>{
   try{await navigator.clipboard.writeText(CA);msg.textContent='Copied'}
