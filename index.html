@@ -4,19 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Neuralese — $NEURALESE</title>
+<link rel="icon" href="favicon.png">
 <meta name="claude:search" content="Website for the Neuralese memecoin launching on On Curb (Robinhood Chain), themed on the idea of AI agents talking to each other in vectors instead of words. Visitors read what neuralese means, copy the contract address, follow buying steps and play with a text-to-vector encoder. Dark, black-and-white techno look with an animated signal between two machine nodes, like a crypto token landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@1,700;1,900&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@1,700;1,900&family=Exo+2:wght@700;800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* VOICE: cold, precise, a little ominous — machines whispering.
    IDEA: a signal intercept console: two agents exchanging packets we cannot read.
    PICTURE: full-bleed canvas, two nodes, streams of vector packets between them.
    COLOUR and TYPE: black field, white outlined italic (their logo), one signal orange accent; Saira italic + Plex.
    LAYOUT: hero intercept, then explainer, encoder, buy steps, token facts, footer. */
-:root{color-scheme:dark;--bg:#060708;--bg2:#0e1013;--ink:#f2f3f5;--mute:#9aa0a8;--line:#23272d;--acc:#ff5a36}
+:root{color-scheme:dark;--bg:#000;--bg2:#0b0b0c;--ink:#f2f3f5;--mute:#9aa0a8;--line:#23272d;--acc:#ffc21a}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
-a{color:inherit}h2{font:italic 900 clamp(32px,5vw,52px)/1.05 Saira,sans-serif;margin:0 0 18px;text-wrap:balance;letter-spacing:.01em}
+a{color:inherit}h2{font:800 clamp(32px,5vw,52px)/1.05 "Exo 2",sans-serif;margin:0 0 18px;text-wrap:balance;letter-spacing:.01em}
 .band{padding:clamp(40px,6vw,96px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border:1.5px solid var(--ink);border-radius:4px;font-weight:600;text-decoration:none;background:none;color:var(--ink);font-size:15px;cursor:pointer}
 .btn.solid{background:var(--ink);color:var(--bg)}.btn:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
@@ -27,35 +28,35 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:5;background:rgba(6,7,8,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
-.logo{font:italic 900 22px/1 Saira,sans-serif;color:transparent;-webkit-text-stroke:1.2px var(--ink);text-decoration:none;margin-right:auto;letter-spacing:.02em}
+.logo{display:inline-flex;align-items:center;gap:10px;font:800 21px/1 "Exo 2",sans-serif;color:var(--ink);text-decoration:none;margin-right:auto;letter-spacing:.03em}.logo img{width:34px;height:34px;border-radius:50%}.logo b{color:var(--acc);font-weight:800}
 nav .links{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px}nav .links a{text-decoration:none;color:var(--mute);padding:8px 0}nav .links a:hover{color:var(--ink)}
 </style>
 <nav><div class="wrap">
-  <a class="logo" href="#top">NEURALESE</a>
+  <a class="logo" href="#top"><img src="icon.png" alt="" width="34" height="34">NEURAL<b>ESE</b></a>
   <div class="links"><a href="#what">What it is</a><a href="#encoder">Translator</a><a href="#buy">How to buy</a><a href="#token">Token</a></div>
 </div></nav>
 
 <style>
 .hero{position:relative;min-height:min(92vh,820px);display:grid;align-items:end;border-bottom:1px solid var(--line);overflow:hidden}
 .hero .fig{position:absolute;inset:0}.hero canvas{width:100%;height:100%;display:block}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(6,7,8,.92) 82%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.92) 82%);pointer-events:none}
 .hero .copy{position:relative;z-index:2;padding:0 max(5vw,16px) clamp(36px,6vw,72px);max-width:1240px;margin:0 auto;width:100%}
-.title{font:italic 900 clamp(54px,13vw,168px)/.9 Saira,sans-serif;margin:0;color:transparent;-webkit-text-stroke:clamp(1.5px,.25vw,3px) var(--ink);letter-spacing:.01em;filter:drop-shadow(0 0 18px rgba(255,255,255,.25))}
+.title{margin:0;line-height:0}.title img{width:clamp(200px,32vw,340px);height:auto;border-radius:50%;filter:drop-shadow(0 0 28px rgba(255,194,26,.35))}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .lede{font-size:clamp(17px,2vw,21px);max-width:620px;margin:18px 0 26px;color:#d6d9de}
 .ca{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px}
 .ca code{font:500 14px "IBM Plex Mono",monospace;background:var(--bg2);border:1px solid var(--line);padding:11px 14px;border-radius:4px;overflow-wrap:anywhere;flex:1 1 300px;max-width:560px}
 .cta{display:flex;flex-wrap:wrap;gap:10px}
 .copied{color:var(--acc);font-size:14px;min-width:60px}
-.badge{display:inline-flex;align-items:center;gap:10px;margin:0 0 16px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(14,16,19,.8);font-size:14px;font-weight:600}
+.badge{display:inline-flex;align-items:center;gap:10px;margin:0 0 16px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(11,11,12,.85);font-size:14px;font-weight:600}
 .badge .dot{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 10px var(--acc)}
 </style>
 <header class="hero" id="top">
   <div class="fig"><canvas id="sig" aria-label="Animation of two AI agents exchanging unreadable vector packets"></canvas></div>
   <div class="copy">
     <p class="badge"><span class="dot"></span>Launching on On Curb · Robinhood Chain</p>
-    <h1 class="title">NEURALESE</h1>
+    <h1 class="title"><img src="logo.jpg" alt="Neuralese — The Language of AI" width="340" height="340"><span class="sr">Neuralese</span></h1>
     <p class="lede">The language machines speak when no one is listening. Not words — vectors. <b>$NEURALESE</b> is the community token for the moment AI stopped talking in English.</p>
     <div class="ca">
       <code id="caText">Contract address drops at launch</code>
@@ -114,7 +115,7 @@ nav .links{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px}nav .links a{
 .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;align-items:center}
 .chat{display:grid;gap:12px;min-height:260px;align-content:start}
 .msg{border:1px solid var(--line);border-radius:6px;padding:14px 16px;background:var(--bg);animation:in .4s ease both}
-.msg.b{margin-left:clamp(0px,6vw,60px);border-color:#3a2a25}
+.msg.b{margin-left:clamp(0px,6vw,60px);border-color:#3d3418}
 .msg small{display:block;font-size:13px;color:var(--mute);margin-bottom:4px}.msg .raw{font:13px "IBM Plex Mono",monospace;color:var(--acc);overflow-wrap:anywhere}
 .msg .tr{margin-top:6px;font-size:17px}
 @keyframes in{from{opacity:0;transform:translateY(6px)}}
@@ -157,7 +158,7 @@ nav .links{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px}nav .links a{
 <style>
 .steps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
 .steps li{border:1px solid var(--line);border-radius:6px;padding:22px;background:var(--bg2);counter-increment:s}
-.steps li::before{content:counter(s);display:block;font:italic 900 40px/1 Saira,sans-serif;color:transparent;-webkit-text-stroke:1.2px var(--acc);margin-bottom:12px}
+.steps li::before{content:counter(s);display:block;font:800 40px/1 "Exo 2",sans-serif;color:var(--acc);margin-bottom:12px}
 .steps h3{margin:0 0 6px;font-size:18px}.steps p{margin:0;color:#c3c8ce;font-size:15px}
 @media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -191,10 +192,10 @@ nav .links{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px}nav .links a{
 
 <style>
 footer{border-top:1px solid var(--line);padding:36px max(5vw,16px) 48px;color:var(--mute);font-size:14px}
-footer .wrap{display:grid;gap:10px}footer .logo{font-size:28px;margin:0 0 6px}
+footer .wrap{display:grid;gap:10px}footer .logo{font-size:24px;margin:0 0 6px}
 </style>
 <footer><div class="wrap">
-  <span class="logo">NEURALESE</span>
+  <span class="logo"><img src="icon.png" alt="" width="34" height="34">NEURAL<b>ESE</b></span>
   <p style="margin:0;max-width:72ch">$NEURALESE is a memecoin with no intrinsic value or expected financial return. It is not affiliated with, endorsed by or connected to On Curb, Microsoft or any AI company or researcher mentioned here. Crypto is highly volatile — never invest more than you can afford to lose. Nothing here is financial advice.</p>
 </div></footer>
 
@@ -308,14 +309,14 @@ function frame(now){
   packets.forEach(q=>{q.p+=still?0:q.sp;if(q.p>1){Object.assign(q,{p:0,dir:Math.random()<.5?0:1,lane:(Math.random()-.5)*1.6})}
     const u=q.dir?1-q.p:q.p,x=a.x+dx*u,y=a.y-Math.sin(u*Math.PI)*arc*q.lane;
     const al=Math.sin(q.p*Math.PI);
-    for(let j=0;j<q.len;j++){ctx.fillStyle=(j===0?'rgba(255,90,54,':'rgba(242,243,245,')+(al*(1-j/q.len)*.9)+')';ctx.fillRect(x-(q.dir?-1:1)*j*7-2,y-2,4,4)}
+    for(let j=0;j<q.len;j++){ctx.fillStyle=(j===0?'rgba(255,194,26,':'rgba(242,243,245,')+(al*(1-j/q.len)*.9)+')';ctx.fillRect(x-(q.dir?-1:1)*j*7-2,y-2,4,4)}
     if(W>520&&q.lane>.5){ctx.fillStyle='rgba(154,160,168,'+al*.7+')';ctx.fillText(q.txt,x,y-10)}
   });
   // nodes
   [a,b].forEach((n,i)=>{const r=Math.min(W,H)*.06+6,pulse=1+Math.sin(t*2.4+i*2)*.06;
     const g=ctx.createRadialGradient(n.x,n.y,0,n.x,n.y,r*3);g.addColorStop(0,'rgba(255,255,255,.18)');g.addColorStop(1,'rgba(255,255,255,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(n.x,n.y,r*3,0,7);ctx.fill();
     ctx.strokeStyle='#f2f3f5';ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(n.x,n.y,r*pulse,0,7);ctx.stroke();
-    ctx.beginPath();ctx.arc(n.x,n.y,r*.55,0,7);ctx.strokeStyle='rgba(255,90,54,.9)';ctx.stroke();
+    ctx.beginPath();ctx.arc(n.x,n.y,r*.55,0,7);ctx.strokeStyle='rgba(255,194,26,.9)';ctx.stroke();
     ctx.fillStyle='#f2f3f5';ctx.font='600 12px "IBM Plex Sans",sans-serif';ctx.fillText(i?'AGENT B':'AGENT A',n.x,n.y+r+22);
   });
   // translation ticker
